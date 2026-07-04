@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Builder",
+  "description": "Production-ready AI Resume Builder with multiple professional templates, real-time ATS optimization, grammar check, and direct resume sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
